@@ -49,6 +49,16 @@
         });
       }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
       reveals.forEach(function (el) { io.observe(el); });
+      // failsafe: anything already scrolled past (restored scroll, anchor link,
+      // observer never firing) gets revealed regardless
+      var sweep = function () {
+        var h = window.innerHeight;
+        reveals.forEach(function (el) {
+          if (!el.classList.contains('in') && el.getBoundingClientRect().top < h) el.classList.add('in');
+        });
+      };
+      window.addEventListener('load', function () { setTimeout(sweep, 400); });
+      setTimeout(sweep, 2500);
     }
   }
 
