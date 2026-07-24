@@ -19,6 +19,7 @@
 | Mailing address | 95 Southmoor Rd., Winnipeg, Manitoba, Canada R2J 2P3 | Book Now |
 | Day job | Winnipeg Fire Paramedic Service (four days on, four days off) | Bio page |
 | Family | Wife Kirsten (married 2003); sons Maddox (Sept 2005) and Beckett (Feb 2011); daughter Ruby (Feb 2007) | Bio page |
+| Instagram | **@stickflingersmanitobabowhunts** — https://www.instagram.com/stickflingersmanitobabowhunts/ | Verified live 2026-07-24: bio reads "Owner of Stickflingers (Manitoba Bowhunts). Traditional bow hunting for bears here in Manitoba." Not linked from their current website. A separate personal account, @ryanderlago, also exists — not used on the demo. |
 
 ## The two camps
 
@@ -29,7 +30,7 @@
 - **Their published claim:** "The western side of Manitoba has the highest color phase percentage in the province and being largely agricultural aids in the growth of the bears." Also: hunting pressure is limited due to the small number of hunters relative to the size of the area; the Porcupine Hills is one of the few areas of Manitoba with elevation changes plus lakes, rivers, creeks and swamps. (Info page — quoted/paraphrased faithfully, not embellished.)
 - **Weapon rule:** "No guns, no crossbows, no exceptions." Bows only. They **specialize in traditional bowhunts** ("Although we love bowhunting as a whole, we specialize in traditional bowhunts and everything involved with getting extra close to our quarry"). Guides are "familiar with both modern and traditional bowhunting equipment." → **Bow-only camp with a traditional focus; compounds are not excluded.** Do not write "traditional tackle only."
 - **Format:** six-day hunt, **Sunday to Friday**, **8 to 12 hunters a week**, over **three weeks**. Each hunter hunts multiple stands for varying conditions.
-- **Lodging:** wall tents with cots, stoves, raised floors and generator-powered lights. Hot shower, common areas, dining enclosure.
+- **Lodging:** their published site says wall tents with cots, stoves, raised floors and generator-powered lights, hot shower, common areas, dining enclosure. **Evan flagged 2026-07-24 that he does not believe this is current** — he believes the bow camp now has some other kind of accommodation, though he was not certain what. We have no better information than what they publish, and are not going to invent a replacement, so the demo still shows the published tent facts but with reduced emphasis and an explicit "confirm this before it goes live" callout on the dedicated Camp section (`bow-camp.html`). **Resolve with Ryan before anything here is shown as final.**
 - **Food:** cooking facilities, cutlery and dishes provided; **meals are the client's responsibility**. Camp provides freezers, a small fridge, a large 3-burner propane stove, propane grill, microwave, toaster, kettle, coffee maker, all pots/pans/cutlery/cleaning supplies, and all condiments, coffee, tea, milk, creamer, drinking water, salts and spices. Hunters bring their main food and snacks.
 - **Utilities:** electricity and running water in camp. **Cell service in camp, and at some baits.**
 - **Provided:** all stands, blinds, skinning gear, practice targets. Transportation on arrival at camp and all hunt-related services.
@@ -42,6 +43,8 @@
 - **GHA 18 = the Duck Mountain area** (verified against Manitoba government / MMF Game Hunting Area references; GHAs 18, 18A, 18B, 18C are Duck Mountain). Duck Mountain sits directly south of the Porcupine Mountain / GHA 13 ground.
 - **From Evan (client brief, 2026-07-24):** the all-weapons camp is a **bed-and-breakfast style stay with meals provided** — a step up in comfort from the wall-tent bow camp.
 - **UNVERIFIED / needs Ryan:** all-weapons camp price, dates, capacity, exact lodge name and location, which weapons are permitted, and photos. All of these appear on the demo as clearly labeled placeholders.
+- **From Evan (2026-07-24, second pass):** the two camps run behind **separate, dedicated guide crews** — not the same crew working both. The demo previously assumed a shared crew and has been corrected throughout.
+- **From Evan (2026-07-24, second pass):** Stickflingers does **not use trail cameras** over baits — a fair-chase practice, called out once on `about.html`.
 
 ## Pricing — as published on their site (dated, not adjusted)
 
@@ -85,8 +88,9 @@ All photography is **their own**, pulled from stickflingers.com. Source resoluti
 | `bear-black-late.jpg` (320px) | Black bear, bare-tree (late-season-looking) timber |
 | `ryan-cinnamon-trad.jpg` (360px) | Cinnamon color-phase bear, hunter in plaid and a toque holding a traditional bow. **This is the photo on their Bio page**, so it is presented in the About section; it is reasonable to read it as Ryan, but confirm before captioning him by name in a live build. |
 | `manitoba-zones-map.jpg` (486px) | The Manitoba hunting-zone map they publish on their Info page. Its own legend reads "Deer Hunting Zones"; captioned on the demo as their published map, not relabeled. |
-| `logo.png` / `logo-dark-ink.png` | **Their real logo**, isolated from the parchment header strip of their current site by keying out the background. Red is sampled from the original: **#CE0A36**. |
-| `favicon.png` / `mark-archer.png` | The archer figure from their own logo, isolated. |
+| `logo.png` / `logo-dark-ink.png` | **Their real logo**, isolated from the parchment header strip of their current site by keying out the background. Red is sampled from the original: **#CE0A36**. Re-extracted 2026-07-24 (second pass) after the first pass clipped the archer's bow — his drawn bow and string are now intact, matching their site. |
+| `favicon.png` / `mark-archer.png` | The archer figure from their own logo, isolated (body silhouette; the bow's anti-aliased curve is too fine to isolate cleanly at favicon scale, so the small browser-tab icon is body-only — the full bow shows correctly on the main logo used sitewide). |
+| `hero-chocolate-recurve.jpg` | Re-cropped 2026-07-24 (second pass): the uncropped source put the bear's rump/haunch across the left third of frame with the bow, head and hunter compressed to the right. Trimmed the left ~19% so the bow and bear's face lead the composition. |
 
 ## Videos — verified live 2026-07-24 (Vimeo, uploaded by "Toban Penner", the site's designer)
 
@@ -110,6 +114,18 @@ Thumbnails were pulled from Vimeo's own oEmbed endpoint and are stored locally; 
 - All-weapons camp price, dates, capacity, lodge name, photos
 - Season dates (spring/fall windows are not published on their site)
 - Number of active bait sites
+
+## Revisions — 2026-07-24, second pass (Evan's feedback)
+
+1. Hero photo re-cropped (see Photos table) so the bow and bear's face lead, not the rump.
+2. Bow camp accommodation: Evan doubts "wall tents" is still current. Published-facts kept (no better information exists) but de-emphasized, with an explicit on-page callout to confirm with Ryan. See the Lodging note above.
+3. Homepage no longer frames the two camps as "very different" — reworded to "two camps to choose from," since it is the same outfit either way.
+4. Removed the invented caption "Still the biggest bodies" on the true-black photo card (never a sourced fact) and reworded the color-phase headline: black is still the majority, the pitch is elevated odds, not "almost never black."
+5. Added "no trail cameras" as a fact (from Evan directly, not their published site) — one clean mention on `about.html`, not scattered.
+6. Removed the "Not everybody shoots a bow. Everybody still wants the bear." headline on `all-weapons-camp.html` — reworded to "Bring the weapon you already shoot."
+7. Logo re-extracted with the archer's bow intact (see Photos table).
+8. Corrected "same crew runs both camps" to separate, dedicated crews per camp — fixed on `index.html`, `about.html`, `all-weapons-camp.html`.
+9. Added their real Instagram, verified live (see Business table) — footer on all seven pages, plus a contact card on `book.html`.
 
 ## The sales hook (what's wrong with the current site)
 

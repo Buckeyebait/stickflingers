@@ -21,6 +21,7 @@ A concept redesign built entirely from their own content and their own photograp
 | Second motif | A **riser lamination stripe** (walnut / buckskin / blood) under CTA headings |
 | Heritage nod | A **deckled paper edge** between dark and bone sections, a quiet callback to their torn-parchment header without copying it |
 | Favicon | The archer figure lifted out of their own logo, on the brand red |
+| Instagram | **@stickflingersmanitobabowhunts**, verified live, linked from every footer and from `book.html`. Not linked from their current site. |
 
 ## Pages
 
@@ -60,6 +61,11 @@ A concept redesign built entirely from their own content and their own photograp
 5. Their outbound resource links are **dead** (Starwood, the old Manitoba conservation URL, the old RCMP path). This build points them at pages that are live today.
 6. Prices page still carries a stale "subject to change for years beyond 2022" line next to 2026 and 2028 rates.
 
-## One thing to confirm with Evan
+## Open questions for Evan / Ryan
 
-The brief said the first camp is **trad only**. Their published copy says **"no guns, no crossbows, no exceptions"** and **"we specialize in traditional bowhunts"**, and the bio says the guides know "both modern and traditional bowhunting equipment". So the site is written as **bows only with a traditional specialty**, which compounds are not excluded from. If Ryan has actually gone traditional-tackle-only, that is a one line change on `bow-camp.html` and the home page camp card.
+1. **Trad only vs. bows only.** The brief said the first camp is trad only. Their published copy says "no guns, no crossbows, no exceptions" and "we specialize in traditional bowhunts," and the bio says guides know "both modern and traditional bowhunting equipment." The site is written as **bows only with a traditional specialty**, which compounds are not excluded from. If Ryan has gone traditional-tackle-only, that is a one line change on `bow-camp.html` and the home page camp card.
+2. **Bow camp accommodation.** Evan does not believe the published "wall tents" detail is still accurate, but was not sure what has replaced it. The demo still shows the published facts (no better information exists, and we do not invent replacements) but with reduced emphasis and an on-page "confirm before this goes live" callout on `bow-camp.html`. Needs a real answer from Ryan before this goes to a client.
+
+## Second-pass revisions (2026-07-24, same day)
+
+Evan reviewed the first build and flagged nine things: the hero photo crop, the tent-camp assumption above, framing the two camps as "very different" rather than just two options, an unsourced "almost never black" / "biggest bodies" claim, no mention that they do not run trail cameras, a headline he found off ("Not everybody shoots a bow..."), the logo's archer missing his bow, a false "same crew runs both camps" claim, and no Instagram link. All nine are fixed; full detail in [FACTS.md](FACTS.md#revisions--2026-07-24-second-pass-evans-feedback).
