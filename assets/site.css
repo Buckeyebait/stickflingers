@@ -355,7 +355,7 @@ body.nav-open{ overflow:hidden; }
 
 .hero-caption{
   position:relative; z-index:3;
-  margin-top:-2.4rem; padding-bottom:.4rem;
+  margin-top:1.6rem; padding-bottom:.4rem;
   display:flex; flex-wrap:wrap; gap:.6rem 1.1rem; align-items:center;
 }
 
