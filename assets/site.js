@@ -37,28 +37,39 @@
     window.addEventListener('scroll', shade, { passive: true });
   }
 
-  /* ---- reveal on scroll ---- */
-  var reveals = document.querySelectorAll('.reveal');
+  /* ---- reveal on scroll ----
+     Deliberately a plain rAF-throttled scroll sweep rather than
+     IntersectionObserver: a section that never un-hides is far worse than a
+     section that fades a beat early, and this path has no observer quirks. */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
   if (reveals.length) {
-    if (!('IntersectionObserver' in window) || document.documentElement.classList.contains('noanim')) {
+    if (document.documentElement.classList.contains('noanim')) {
       reveals.forEach(function (el) { el.classList.add('in'); });
     } else {
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) {
-          if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
-        });
-      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
-      reveals.forEach(function (el) { io.observe(el); });
-      // failsafe: anything already scrolled past (restored scroll, anchor link,
-      // observer never firing) gets revealed regardless
+      var ticking = 0;
       var sweep = function () {
-        var h = window.innerHeight;
+        var trigger = window.innerHeight * 0.94;
+        var remaining = 0;
         reveals.forEach(function (el) {
-          if (!el.classList.contains('in') && el.getBoundingClientRect().top < h) el.classList.add('in');
+          if (el.classList.contains('in')) return;
+          if (el.getBoundingClientRect().top < trigger) el.classList.add('in');
+          else remaining++;
         });
+        if (!remaining) {
+          window.removeEventListener('scroll', onScroll);
+          window.removeEventListener('resize', onScroll);
+        }
       };
-      window.addEventListener('load', function () { setTimeout(sweep, 400); });
-      setTimeout(sweep, 2500);
+      var onScroll = function () {
+        if (ticking) return;
+        ticking = requestAnimationFrame(function () { ticking = 0; sweep(); });
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+      sweep();
+      window.addEventListener('load', function () { setTimeout(sweep, 200); });
+      // last resort: nothing stays invisible past 6 seconds
+      setTimeout(function () { reveals.forEach(function (el) { el.classList.add('in'); }); }, 6000);
     }
   }
 
